@@ -1,0 +1,97 @@
+body {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background-color: #ffe4ec;
+  color: #333;
+  text-align: center;
+  padding: 20px;
+}
+
+header {
+  background-color: #ffb6c1;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+h1 {
+  color: #d63384;
+}
+
+nav {
+  margin: 20px 0;
+}
+
+nav button {
+  background: #ff69b4;
+  border: none;
+  padding: 8px 12px;
+  color: white;
+  font-size: 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 0 5px;
+}
+
+nav button:hover {
+  background: #d63384;
+}
+
+.lesson {
+  background: #fff0f5;
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 15px;
+  width: 80%;
+  max-width: 500px;
+  display: none;
+}
+
+.rule {
+  font-weight: 600;
+  margin: 10px 0;
+  padding: 5px 10px;
+  border-radius: 8px;
+  background-color: #ffe0f0;
+}
+
+.example {
+  background: #fff0f8;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px dashed #ffb6c1;
+}
+
+.example small {
+  display: block;
+  color: #6b6b6b;
+  margin-top: 5px;
+  font-size: 13px;
+}
+
+.test input {
+  padding: 5px 8px;
+  border-radius: 5px;
+  border: 1px solid #ffb6c1;
+  margin: 5px 0;
+}
+
+button {
+  background: #ff69b4;
+  border: none;
+  padding: 10px 15px;
+  color: white;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+button:hover {
+  background: #d63384;
+}
+
+footer {
+  margin-top: 20px;
+  color: #6b6b6b;
+  font-size: 13px;
+}

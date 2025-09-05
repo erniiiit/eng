@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English for Taimashka-romashka 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Привет, мой умный дядька! 💕</h1>
+    <p>Добро пожаловать в твой персональный английский уголок от твоей самой красивой девушки 💖</p>
+  </header>
+
+  <nav>
+    <button onclick="showLesson(1)">Урок 1: Местоимения</button>
+    <button onclick="showLesson(2)">Урок 2: Структура предложения</button>
+    <button onclick="showLesson(3)">Урок 3: Глаголы</button>
+  </nav>
+
+  <main>
+    <!-- Урок 1 -->
+    <section class="lesson" id="lesson-1">
+      <h2>Урок 1: Личные местоимения</h2>
+      <p>Милый, местоимения — это слова, которые заменяют имена. Я буду писать от себя, чтобы тебе было приятно и понятно.</p>
+      <div class="rule">I • you • he • she • we • they • it</div>
+
+      <div class="example">
+        <strong>Примеры про нас:</strong><br>
+        <em>I love my Taimashka-romashka.</em><br>
+        <small>— Я люблю своего таймашку-ромашку.</small><br><br>
+        <em>You are my smart accountant.</em><br>
+        <small>— Ты мой умный дядька / милый бухгалтер.</small>
+      </div>
+
+      <div class="test" id="test-pronouns">
+        <p>Заполни пропуски, умный дядька:</p>
+        <label>1. ___ am your beautiful girlfriend: <input type="text" data-answer="i"></label><br>
+        <label>2. ___ are my smart accountant: <input type="text" data-answer="you"></label><br>
+        <label>3. ___ love each other very much: <input type="text" data-answer="we"></label><br>
+        <button onclick="checkFill('test-pronouns')">Проверить</button>
+        <button onclick="resetFill('test-pronouns')">Сбросить</button>
+        <p id="result-test-pronouns"></p>
+      </div>
+    </section>
+
+    <!-- Урок 2 -->
+    <section class="lesson" id="lesson-2">
+      <h2>Урок 2: Структура предложения</h2>
+      <p>Милый бухгалтер, структура предложения — это порядок слов. Формула: <strong>Subject + Verb + Object</strong></p>
+
+      <div class="example">
+        <strong>Примеры про нас:</strong><br>
+        <em>I love my smart accountant.</em><br>
+        <small>— Я люблю своего умного дядьку.</small><br><br>
+        <em>We watch cute cats together.</em><br>
+        <small>— Мы смотрим на милых котиков вместе.</small>
+      </div>
+
+      <div class="test" id="test-structure">
+        <p>Заполни пропуски, таймашка-ромашка:</p>
+        <label>1. ___ love my smart accountant: <input type="text" data-answer="i"></label><br>
+        <label>2. ___ watch cute cats together: <input type="text" data-answer="we"></label><br>
+        <button onclick="checkFill('test-structure')">Проверить</button>
+        <button onclick="resetFill('test-structure')">Сбросить</button>
+        <p id="result-test-structure"></p>
+      </div>
+    </section>
+
+    <!-- Урок 3 -->
+    <section class="lesson" id="lesson-3">
+      <h2>Урок 3: Глаголы</h2>
+      <p>Милый, глаголы — это действия. Я подбираю только те, что связаны с нами и нашими любимыми животными 🐱🦆🐇</p>
+
+      <div class="rule">love • watch • play • eat • sleep</div>
+
+      <div class="example">
+        <strong>Примеры про нас:</strong><br>
+        <em>I play with cute rabbits.</em><br>
+        <small>— Я играю с милыми кроликами.</small><br><br>
+        <em>You eat chocolate with me.</em><br>
+        <small>— Ты ешь шоколад со мной.</small>
+      </div>
+
+      <div class="test" id="test-verbs">
+        <p>Заполни пропуски, милый бухгалтер:</p>
+        <label>1. ___ play with cute rabbits: <input type="text" data-answer="i"></label><br>
+        <label>2. ___ eat chocolate with me: <input type="text" data-answer="you"></label><br>
+        <button onclick="checkFill('test-verbs')">Проверить</button>
+        <button onclick="resetFill('test-verbs')">Сбросить</button>
+        <p id="result-test-verbs"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Твой персональный английский уголок 💖</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
